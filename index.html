@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>King Ghislain's Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-mode">
+    <header>
+        <div class="logo">King Ghislain</div>
+        <nav>
+            <a onclick="showPage('home')">Home</a>
+            <a onclick="showPage('about')">About Me</a>
+            <a onclick="showPage('classes')">Classes</a>
+            <a onclick="showPage('stem')">STEM</a>
+            <a onclick="showPage('school-life')">School Life</a>
+            <a onclick="showPage('fashion')">Fashion</a>
+            <a onclick="showPage('contact')">Contact</a>
+        </nav>
+        <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+    </header>
+
+    <main>
+        <section id="home">
+            <h1>Welcome to My Portfolio</h1>
+            <p>Explore my journey, achievements, and creative work</p>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="about-images">
+                <div class="about-image">
+                    <img src="https://fcsqbqyomghwjhlnmvgn.supabase.co/storage/v1/object/public/attachments/7048641b-6f3a-4841-91d0-e59149d6fae3.png" alt="King Ghislain - Patterned Jacket">
+                </div>
+                <div class="about-image">
+                    <img src="https://fcsqbqyomghwjhlnmvgn.supabase.co/storage/v1/object/public/attachments/f415b61c-9f8d-4591-9968-6f95c8a6a5e3.png" alt="King Ghislain - Night">
+                </div>
+            </div>
+            <div class="about-text">
+                <p>Hello! I'm King Ghislain MUNYABUHORO, a passionate and driven student with a deep interest in fashion, technology, and personal development. My portfolio showcases my diverse interests and accomplishments across various domains.</p>
+                <p>I believe in the power of creativity, innovation, and continuous learning. Whether it's through my fashion designs, STEM projects, or community involvement, I strive to make a positive impact in everything I do.</p>
+                <p>I'm always eager to connect with like-minded individuals and explore new opportunities for growth and collaboration.</p>
+            </div>
+        </section>
+
+        <section id="classes">
+            <h2>Classes</h2>
+            <div class="classes-grid">
+                <div class="class-card">
+                    <h3>Mathematics</h3>
+                    <p>The systematic study of numbers, quantities, shapes, patterns, and their relationships. As an academic subject, it serves as a universal language and the foundation for logic, requiring problem-solving and rigorous deductive reasoning to model the world</p>
+                </div>
+                <div class="class-card">
+                    <h3>Science</h3>
+                    <p>The study of the physical world, living organisms, and matter. It includes specific subjects like biology (the study of life), chemistry (the study of substances and how they react), and physics (the study of energy and forces).</p>
+                </div>
+                <div class="class-card">
+                    <h3>English LL</h3>
+                    <p>Focuses on the analysis of texts written in English. Students read diverse works (such as poems, plays, and novels) to understand themes, cultural contexts, historical perspectives, and human nature.</p>
+                </div>
+                <div class="class-card">
+                    <h3>Visual Arts</h3>
+                    <p>Explores human creativity through the creation and critical analysis of works meant to be seen. Students learn to translate thoughts, emotions, and cultural narratives into tangible visual forms while studying the historical, social, and aesthetic contexts behind them.</p>
+                </div>
+                <div class="class-card">
+                    <h3>Design</h3>
+                    <p>Academic discipline focused on the strategic planning and problem-solving used to shape our physical, digital, and conceptual environments. Rather than just making things look visually appealing, it is a process-driven field that evaluates user needs and tests solutions before they are created</p>
+                </div>
+                <div class="class-card">
+                    <h3>Integrated Humanities</h3>
+                    <p>an interdisciplinary school subject that blends traditional studies—such as history, geography, economics, and civics—into a single, unified course. Instead of treating these subjects separately, it explores how human societies, environments, and cultures interact</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="stem">
+            <h2>STEM Projects</h2>
+            <div class="stem-grid">
+                <div class="stem-box">
+                    <div class="stem-header" onclick="toggleSTEM(this)">Sensing the future</div>
+                    <div class="stem-image">
+                        <img src="https://fcsqbqyomghwjhlnmvgn.supabase.co/storage/v1/object/public/attachments/5f946bfe-c23a-4276-9676-fffe1a52adcc.png" alt="Science Project">
+                    </div>
+                    <div class="stem-description">
+                        <p>Sensing the Future as an MYP STEM concept defines how we use sensors, coding, and data analytics to predict future trends or automate physical responses. It combines scientific data collection with mathematical modeling and technological design to anticipate changes, from environmental shifts to smart-city engineering</p>
+                    </div>
+                </div>
+
+                <div class="stem-box">
+                    <div class="stem-header" onclick="toggleSTEM(this)">Building a biohabitat</div>
+                    <div class="stem-image">
+                        <img src="https://fcsqbqyomghwjhlnmvgn.supabase.co/storage/v1/object/public/attachments/85de4f45-e1d4-49f2-874d-cf50e1ce8636.png" alt="Technology Project">
+                    </div>
+                    <div class="stem-description">
+                        <p>Building a bio habitat is a hands-on STEM project that challenges students to design and construct a functional 3D environment that sustains living organisms. It combines biological sciences (ecosystems, ecology) with engineering to create models that provide the four essential survival requirements: food, water, cover, and space.</p>
+                    </div>
+                </div>
+
+                <div class="stem-box">
+                    <div class="stem-header" onclick="toggleSTEM(this)">Launch your website</div>
+                    <div class="stem-image">
+                        <img src="https://fcsqbqyomghwjhlnmvgn.supabase.co/storage/v1/object/public/attachments/ca2bf696-7624-4862-83b6-d1fa2e0ade26.png" alt="Engineering Project">
+                    </div>
+                    <div class="stem-description">
+                        <p>Launching your website means the final, live publication of a digital project on the internet. It involves moving your coded or builder-designed site from a testing phase to a publicly accessible web domain</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="school-life">
+            <h2>School Life</h2>
+            <div class="school-life-container">
+                <div class="school-life-items">
+                    <div class="school-life-item">
+                        <div class="icon">🎯</div>
+                        <h3>Leadership</h3>
+                        <p>Taking charge of projects and initiatives, guiding teams toward shared goals with vision and responsibility.</p>
+                    </div>
+                    <div class="school-life-item">
+                        <div class="icon">🤝</div>
+                        <h3>Community Service</h3>
+                        <p>Giving back to the community through volunteer work and service projects that make a positive difference.</p>
+                    </div>
+                    <div class="school-life-item">
+                        <div class="icon">🎪</div>
+                        <h3>Clubs & Organizations</h3>
+                        <p>Actively participating in various clubs and organizations, building connections and exploring diverse interests.</p>
+                    </div>
+                    <div class="school-life-item">
+                        <div class="icon">🎓</div>
+                        <h3>Student Life</h3>
+                        <p>Balancing academics with personal growth, making the most of the student experience and college opportunities.</p>
+                    </div>
+                    <div class="school-life-item">
+                        <div class="icon">📚</div>
+                        <h3>Events & Workshops</h3>
+                        <p>Attending and organizing educational and networking events that foster learning and personal development.</p>
+                    </div>
+                    <div class="school-life-item">
+                        <div class="icon">🏆</div>
+                        <h3>Competitions</h3>
+                        <p>Challenging myself through competitions and contests that test skills and drive continuous improvement.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="fashion">
+            <h2>Fashion</h2>
+            <div class="carousel-container">
+                <div class="carousel-slide active">
+                    <img src="https://fcsqbqyomghwjhlnmvgn.supabase.co/storage/v1/object/public/attachments/44ee9cec-5d0b-4e6b-95e0-c60f170e4bad.jpeg" alt="Fashion Outfit 1">
+                </div>
+                <div class="carousel-slide">
+                    <img src="https://fcsqbqyomghwjhlnmvgn.supabase.co/storage/v1/object/public/attachments/ad610cd2-2905-480a-a12e-37f54cb98eac.jpeg" alt="Fashion Outfit 2">
+                </div>
+                <div class="carousel-slide">
+                    <img src="https://fcsqbqyomghwjhlnmvgn.supabase.co/storage/v1/object/public/attachments/be80a5b9-9f70-462f-95af-86f1a50d55cb.jpeg" alt="Fashion Outfit 3">
+                </div>
+                <div class="carousel-slide">
+                    <img src="https://fcsqbqyomghwjhlnmvgn.supabase.co/storage/v1/object/public/attachments/425953e4-8ddb-4a8c-b260-cf4fa89fd5c0.png" alt="Fashion Outfit 4">
+                </div>
+                <div class="carousel-slide">
+                    <img src="https://fcsqbqyomghwjhlnmvgn.supabase.co/storage/v1/object/public/attachments/5529e15d-a6d1-4edd-8436-4d9d082c0362.jpeg" alt="Fashion Outfit 5">
+                </div>
+
+                <div class="carousel-nav">
+                    <button class="carousel-btn" onclick="prevSlide()">← Prev</button>
+                    <div class="carousel-dots">
+                        <span class="dot active" onclick="goToSlide(0)"></span>
+                        <span class="dot" onclick="goToSlide(1)"></span>
+                        <span class="dot" onclick="goToSlide(2)"></span>
+                        <span class="dot" onclick="goToSlide(3)"></span>
+                        <span class="dot" onclick="goToSlide(4)"></span>
+                    </div>
+                    <button class="carousel-btn" onclick="nextSlide()">Next →</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <div class="contact-sections">
+                <div class="contact-section">
+                    <h3>Send me an email</h3>
+                    <form class="email-form" action="https://formsubmit.co/kingmunyabuhoroghislain@gmail.com" method="POST">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                        <input type="hidden" name="_captcha" value="false">
+                        <button type="submit">Send Email</button>
+                    </form>
+                </div>
+                <div class="contact-section">
+                    <h3>Follow Me</h3>
+                    <div class="social-links">
+                        <a href="https://instagram.com" class="social-link" title="Instagram">📷</a>
+                        <a href="https://twitter.com" class="social-link" title="Twitter">𝕏</a>
+                        <a href="https://snapchat.com" class="social-link" title="Snapchat">👻</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
